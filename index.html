@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha Loja de Camisetas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1 class="shop-title">Minha Loja de Camisetas</h1>
+
+  <div class="products">
+
+    <div class="product-container" data-name="Cabelinho" data-price="39.99" data-whatsapp="5599999999999">
+      <div class="main-image">
+        <img class="base" src="img/camisa1-base.png" alt="Camiseta Base">
+        <img class="stamp" src="img/camisa1-estampa.png" alt="Estampa">
+      </div>
+      <div class="product-info">
+        <h1 class="product-title">Camiseta Oversized <span class="highlight">Cabelinho</span></h1>
+        <span class="price">R$ 39,99</span>
+
+        <div class="sizes">
+          <button class="size active">P</button>
+          <button class="size">M</button>
+          <button class="size">G</button>
+          <button class="size">GG</button>
+        </div>
+
+        <div class="color-picker">
+          <button class="color-btn preta active" data-base="img/camisa1-base.png" data-stamp="img/camisa1-estampa.png"></button>
+          <button class="color-btn branca" data-base="img/camisa1-branca.png" data-stamp="img/camisa1-estampa-branca.png"></button>
+        </div>
+
+        <div class="cep-quantity-container">
+          <div class="quantity">
+            <button class="minus">-</button>
+            <span class="qty">1</span>
+            <button class="plus">+</button>
+          </div>
+          <div class="cep-container">
+            <div style="display:flex; gap:5px;">
+              <input type="text" class="cep-input" placeholder="CEP">
+              <button class="cep-btn">Buscar</button>
+            </div>
+            <div class="address-display"></div>
+            <div class="shipping-methods-container">
+              <span class="strikethrough">PAC R$ 20,00</span>
+              <span class="strikethrough">Sedex R$ 30,00</span>
+              <span class="strikethrough">Transportadora R$ 50,00</span>
+              <span class="frete-gratis">- FRETE GRÁTIS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="total">Total: R$ 39,99</div>
+        <a class="buy-btn" href="#" target="_blank">Compre Agora</a>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
